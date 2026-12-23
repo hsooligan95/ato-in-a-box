@@ -1,3 +1,6 @@
 __pycache__/
 *.egg-info/
 .pytest_cache/
+
+# Graphify knowledge graph output
+graphify-out/
